@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-3klf^b)uxi44i=5$%j&#&9lq4ho6oj4l8uui9!6_)x^5jj0x&f
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['smartqueue-a5ri.onrender.com']
 
 
 # Application definition
